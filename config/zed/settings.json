@@ -1,0 +1,36 @@
+{
+  "project_panel": {
+    "dock": "right"
+  },
+  "format_on_save": "on",
+  "language_servers": [
+    "!prettier",
+    "!eslint",
+    "..."
+  ],
+  "languages": {
+    "JavaScript": {
+      "language_servers": [
+        "!eslint",
+        "..."
+      ]
+    },
+    "TypeScript": {
+      "language_servers": [
+        "!eslint",
+        "..."
+      ]
+    },
+    "TSX": {
+      "language_servers": [
+        "!eslint",
+        "..."
+      ]
+    },
+    "CSS": {
+      "language_servers": [
+        "tailwindcss-language-server"
+      ]
+    }
+  }
+}

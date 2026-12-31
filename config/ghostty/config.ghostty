@@ -1,0 +1,6 @@
+window-width = 120
+window-height = 50
+theme = Apple System Colors
+
+# terminal compat on ssh
+command = TERM=xterm-256color /usr/bin/fish
