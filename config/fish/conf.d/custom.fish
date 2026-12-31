@@ -1,0 +1,6 @@
+alias brb="bun run build"
+alias brd="bun run dev"
+alias ff="fastfetch"
+alias dcup="docker compose up"
+alias dcdown="docker compose down"
+alias download="aria2c -x16 -s16 -c"
