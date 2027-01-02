@@ -1,36 +1,23 @@
 {
   "project_panel": {
-    "dock": "right"
+    "dock": "right",
   },
+  "buffer_font_family": "JetBrainsMono Nerd Font",
+  "ui_font_family": "JetBrainsMono Nerd Font",
   "format_on_save": "on",
-  "language_servers": [
-    "!prettier",
-    "!eslint",
-    "..."
-  ],
+  "language_servers": ["!prettier", "!eslint", "..."],
   "languages": {
     "JavaScript": {
-      "language_servers": [
-        "!eslint",
-        "..."
-      ]
+      "language_servers": ["!eslint", "..."],
     },
     "TypeScript": {
-      "language_servers": [
-        "!eslint",
-        "..."
-      ]
+      "language_servers": ["!eslint", "..."],
     },
     "TSX": {
-      "language_servers": [
-        "!eslint",
-        "..."
-      ]
+      "language_servers": ["!eslint", "..."],
     },
     "CSS": {
-      "language_servers": [
-        "tailwindcss-language-server"
-      ]
-    }
-  }
+      "language_servers": ["tailwindcss-language-server"],
+    },
+  },
 }
